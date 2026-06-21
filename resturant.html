@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title></title>
+	<style type="text/css">
+		
+	
+			*{
+			margin: 0px;
+			padding: 0px;
+			box-sizing: border-box;
+			font-family: arial;
+		}
+		.navbar{
+			background-color: #222;
+			display: flex;
+			justify-content: space-between;
+			align-items: center;
+			padding: 15px 50px;
+			position: sticky;
+			top: 0px;
+			z-index: 1000; 
+		}
+		.logo{
+			display: flex;
+			align-items: center;
+			gap:10px;
+
+		}
+		.logo img{
+			width: 60px;
+			height: 60px;
+			border-radius: 50%;
+			object-fit: cover;
+		}
+		.logo h2{
+			color: white;
+			font-size: 28px;
+		}
+        .nav-links{
+        	display: flex;
+        	list-style: none;
+        	gap:30px;
+        }
+        .nav-links a{
+        	text-decoration: none;
+        	color: white;
+        	font-size: 18px;
+
+        	font-weight: 500%
+        	transition:0.3s;
+        }
+        .nav-links a:hover{
+        	color: hotpink;
+
+        }
+        @media(max-width: 768px){
+
+        }
+        .navbar{
+        	padding: 20px;
+        	gap:15px;
+        	/*flex-direction: column;*/
+        }
+        .nav-links{
+        	flex-wrap: wrap; 
+        	justify-content: center;
+        	gap:30px;
+        }
+        .hero{
+        	height: 70vh;
+        	background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6));
+        	 background-image:url(https://virtualbackgrounds.site/wp-content/uploads/2020/08/classy-restaurant.jpg);
+        	background-size:cover;
+        	background-position: center;
+        	background-repeat: no-repeat;
+        	display: flex;
+        	justify-content: center;
+        	align-items: center;
+        	text-align: center;
+        }
+        .hero-content{
+        	color: ;
+        	padding: 30px;
+
+        }
+        .hero-content h1{
+        	font-size: 90px;
+        	margin-bottom: 20px;
+        	letter-spacing: 5px;
+        	text-transform: uppercase;
+
+        }
+        .tagline{
+        	font-size: 30px;
+        	font-style: italic;
+        	margin-bottom: 30px;
+        }
+        .btn{
+        	display: inline-block;
+        	padding: 15px 40px;
+        	background: #d4a017;
+        	color: white;
+        	text-decoration: none;
+        	border-radius:5px;
+        	transition: 0.4s; 
+        }
+        .btn:hover{
+        	background: green;
+        	transform: scale(1.08);
+
+        }
+        .about-section{
+        	padding: 60px 8%;
+        	background: lightyellow;
+        }
+        .about-row{
+        	display: flex;
+        	justify-content: space-between;
+        	gap:60px;
+        	align-items: center;
+        	margin-bottom: 80px;
+        }
+        .about-image,
+        .about-content{
+        	flex: 1;
+
+        }
+        .about-imge  img{
+        	width: 100%;
+        	height: 450px;
+        	object-fit: cover;
+        	border-radius: 20px;
+        	box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+        .about-image img:hover{
+        	transform: scale(1.08);
+        }
+        .section-tag{
+        	color: gold;
+        	font-size: 15px;
+        	font-weight: bold;
+        	letter-spacing: 3px;
+        	text-transform: uppercase;
+        }
+        .about-content h2{
+        	font-size: 42px;
+        	margin: 15px 0 20px;
+        	color: #222;
+
+        }
+        .about-content h2 span{
+        	color: #d4a017;
+        }
+        .about content p{
+        	font-size: 18px;
+        	line-height: 1.8;
+        	color: #555;
+        	margin-bottom: 25px;
+
+        }
+        .features{
+        	display: grid;
+        	grid-template-columns: repeat(2 1fr);
+        	gap:15px;
+        	margin-bottom: 30px;
+
+        }
+        .features div{
+        	background: #fff;
+        	padding: 14px;
+        	border-radius: 10px;
+        	box-shadow: 0 4px 12px blue;
+        	transition: 0.3s;
+
+        }
+        .features div:hover{
+        	transform: translateY(-5px);
+        	box-shadow: blue;
+        }
+        .read-more-btn{
+        	display: inline-block;
+        	text-decoration: none;
+             
+        	background:#f4a300;
+        	color: black;
+        	padding: 14px 30px;
+        	border-radius:  50px 0 50px 0%;
+        	transition: 0.5s;
+        	height: 150px;
+        	width: 150px;
+        	font-weight: bold;
+        	padding: 12px 25px;
+        	cursor: pointer;
+        	box-shadow: 0  0 12px rgba(244,163,0,0.7);
+        	display: flex;
+        	font-size: 16px;
+
+        }
+        .read-more-btn:hover{
+        	background: linear-gradient(45deg,#d48806,#ffb700);
+        	transform: translateY(-5px);
+        	box-shadow: 0 10px 25px blue;
+        }
+        
+         .hero h1 {
+        	color: #black;
+        }
+       .hero  p{
+        	color: #444;
+        }
+        .menu{
+        	display: flex;
+        	justify-content: center;
+        	gap:30px;
+        	flex-wrap: wrap;
+
+        }
+        .item{
+        	background: white;
+        	padding: 20px;
+        	border-radius: 12px;
+        	width: 300px;
+        	box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        	text-align: center;
+
+        	
+        }
+        .item img{
+        	width: 100%;
+        	height: 200px;
+        	object-fit: cover;
+        	border-radius: 10px;
+
+        	
+        	
+        }
+        .section{
+        	padding: 60px 0 ;
+        	text-align: center;
+        }
+        /*.card{
+        	width: 250px;
+        	height: 200px;
+        	object-fit: cover;
+        	border-radius: 10px;
+        	display: flex;
+        	padding: 15px;
+        	align-items: center;
+        	flex-direction: row;
+        	
+        }
+        .card img{
+        	width: 100%;
+        	border-radius: 10px;
+        }*/
+        .rating{
+        	margin-top: 8px;
+        	color: #ff9800;
+        	font-size: 16px;
+        }
+        .stars{
+        	color: #ffb300;
+        	font-size: 18px;
+
+        }
+        .offer{
+        	padding: 20px;
+
+        }
+        .gallery-section{
+        	padding: 50px;
+        	text-align: center;
+
+        }
+        .gallery-section h2{
+        	font-size: 32px;
+        	margin-bottom: 20px;
+        	background: brown;
+
+        }
+        .gallery{
+        	display: grid;
+        	grid-template-columns: repeat(3,1fr);
+        	gap:20px;
+        }
+        .gallery img{
+        	width: 100%;
+        	height: 250px;
+        	object-fit: cover;
+        	border-radius: 12px;
+        	transition: 0.3s;
+        }
+        .gallery img:hover{
+        	transform: scale(1.05);
+        	box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+        @media(max-width: 768px){
+        	.gallery{
+        		grid-template-columns: repeat(2,1fr);
+        	}
+        }
+        @media(max-width: 480){
+        	.gallery{
+        		grid-template-columns: 1fr;
+        	}
+        }
+        .review{
+        	padding: 50px;
+        	text-align: center;
+
+        }
+        .review h2{
+        	font-size: 32px;
+        	margin-bottom: 30px;
+        	background: brown;
+        }
+
+        .review-container{
+        	display: flex;
+        	justify-content: center;
+        	gap:20px;
+        	flex-wrap:wrap;
+
+        }
+        .review-card{
+        	width: 280px;
+        	background: #fff;
+        	padding: 20px;
+        	border-radius: 12px;
+        	box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .review-card:hover{
+        	transform: translateY(-5px);
+        }
+        .review-card img{
+        	width: 70px;
+        	height: 70px;
+        	border-radius: 50%;
+        	object-fit: cover;
+        	margin-bottom: 10px;
+
+        }
+        .review-card h3{
+        	margin:10px 0 5px;
+        }
+        .stars{
+        	color: #f4a300;
+        	margin-bottom: 10px;
+
+        }
+        .review-card p{
+        	font-size: 14px;
+        	color: #555;
+        }
+        .contact-section{
+        	padding: 80px 8%;
+        	background: #faf8f4;
+        }
+        .contact-heading{
+        	text-align: center;
+        	margin-bottom: 50px;
+        }
+        .contact-heading h5{
+        	color: #d4a017;
+        	letter-spacing: 2px;
+        	text-transform: uppercase;
+        	margin-bottom: 10px;
+
+
+        }
+        .contact-heading h2{
+        	font-size: 40px;
+        	color: #222;
+        	margin-bottom: 10px;
+
+        }
+        .contact-heading p{
+        	color: #666;
+        	font-size: 18px;
+        }
+        .contact-container{
+        	display: grid;
+        	grid-template-columns: repeat(4.1fr);
+        	gap:30px;
+        	text-align: center;
+
+        }
+        .contact-item{
+        	padding: 25px 15px;
+        	background: white;
+        	border-radius: 12px;
+        	box-shadow: 0 4px 10px rgba(0,0,0,0.8)
+        	transition:0.3s;
+        	height: 150px;
+        	width: 250px;
+        	text-align: center;
+        	justify-content: center;
+        	/*		R */
+        	gap:20px;
+        }
+        .contact-item:hover{
+        	transform: translateY(-5px);
+        }
+        .contact-item h3{
+        	color: #d4a017;
+        	margin-bottom: 15px;
+        	font-size: 22px;
+        }
+        .contact-item p{
+        	color: #555;
+        	line-height: 1.8;
+        }
+        .@media(max-width: 768px){
+        	.contact-container{
+        		grid-template-columns: 1fr;
+        	}
+        }
+        .footer{
+        	background: #222;
+        	color: white;
+        	padding: 20px 40px;
+        	display: flex;
+        	justify-content: space-between;
+        	align-items: center;
+        	flex-wrap: wrap;
+
+        }
+        .social-icons{
+        	display: flex;
+
+        	align-items: center;
+        	gap:15px;
+
+
+        }
+        .social-icons a{
+        	display: flex;
+        	justify-content: center;
+        	align-items: center;
+        	width:45px;
+        	height: 45px;
+        	background: white;
+        	border-radius: 50px;
+        	text-decoration: none;
+        	transition: 0.3s;
+
+
+        }
+        .social-icons a:hover{
+        	background: gold;
+        	transform-box:translateY(-3px) ;
+
+        }
+        .social-icons img{
+        	width: 24px;
+        	height: 24px;
+        	object-fit: contain;
+
+        }
+        .copyright p{
+        	margin: 0;
+        	color:#cccccc;
+        	font-size: 15px;
+        }
+        .@media(max-width: 768px){
+        	.footer{
+        		flex-direction:column;
+        		gap:15px;
+        		text-align: center;
+
+        	}
+        }
+
+
+
+
+	</style>
+</head>
+<body>
+<header>
+	<nav class="navbar">
+		<div class="logo img">
+			<img src="https://tse1.mm.bing.net/th/id/OIP.vk_jhvHex94dUrmL_qjqbgHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+			<h2>B9 Resturant</h2>
+		</div>
+		<ul class="nav-links">
+			<li><a href="#home">Home</a></li>
+			<li><a href="#about">About</a></li>
+			<li><a href="#menu">Menu</a></li>
+			<li><a href="#gallery">Gallery</a></li>
+			<li><a href="#contact">contact</a></li>
+		</ul></nav>
+         
+         <div></div>
+		<section class="hero">
+			<div class="hero-content">
+			<h1>B9 Resturant</h1>
+			<p class="tagline">
+			test the tradition enjoy the experience</p>
+
+			<button class="btn">order now</button>
+		</div>
+		</section>
+			<div>
+		<section class="about-section" id="about" >
+		
+				<div class="about-row">
+					<div class="about-content">
+				<img src="https://tse1.mm.bing.net/th/id/OIP.Vo9n_G2sQuSXrBXHCAK8_QHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt="resturant interior">
+			</div>
+			<div class="about-content">
+				<span class="section-tag">About Us</span>
+				<h2>Welcome to<span>B9 Resturant</span></h2>
+				<p>
+					At B9 resturant,we believe every meal should be memoral me serve delicious food  prepared with fresh ingrediants,
+					authenic recipes,and exceptional hospitality in a warm,family-friendly atmosphere.
+				</p>
+				<div class="features">
+					<div>fresh resturant</div>
+					<div>expert cheifs</div>
+					<div>family dining</div>
+					<div>premium quality</div>
+				</div>
+				<a href="#" class="read-more-btn">Read more</a>
+			</div>
+		</div>
+		<div class="about-row">
+			
+			<div class="about-content">
+				<span class="section-tag">Our Story</span>
+				<h2>Passion served on every plate</h2>
+				<p>
+					Our journey began with a dream to create a place where people could enjoy authentic flavors and unforgettable moments.every dish reflects and dedicius taste,and customer satisfaction.
+				</p>
+				<div class="features">
+					<div>Authentic receipes</div>
+					<div>memorable experience</div>
+					<div>cozy ambience </div>					
+					<div>made with passion</div>
+				</div>
+				<button class="read-more-btn">explore more</button>
+			</div>
+			<div class="about-image">
+			<img src="https://wallpaperaccess.com/full/385454.jpg" height="100%" width="100%"> 
+		</div>
+	</div>
+	<div class="section" id="menu">
+		<h2>Our Popular Dishes</h2>
+
+		<div class="menu">
+
+			<div class="item">
+				<img src="https://i.pinimg.com/originals/2c/9e/11/2c9e112e1ed85e337cc7d9477c132783.jpg">
+				<h3>South Indian Dishes</h3>
+				<p> Price:500$</p>
+				 <div class="rating">
+        Rating: <span class="stars">⭐⭐⭐⭐⭐</span> 
+      </div></div>
+
+
+				<div class="item">
+					<img src="https://tse2.mm.bing.net/th/id/OIP.CMiJRC_8-hwbXo5E2accXgHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+					<h3>Maharashtrian Dishes</h3>
+					<p>Price:700$</p>
+					 <div class="rating">
+        Rating: <span class="stars">⭐⭐⭐⭐⭐</span> 
+      </div></div>
+
+					<div class="item">
+						<img src="https://www.nativeplanet.com/img/2023/11/a-platter-of-traditional-punjabi-dishes-served-in-ludhiana_1700893871869-1200x675-20231125120802.jpg">
+						<h3>Punjabi Dishes</h3>
+						<p>Price:300$</p>
+        <div class="rating">
+        Rating: <span class="stars">⭐⭐⭐⭐⭐</span> 
+      </div></div>
+
+
+      </div></div>
+						 
+
+      <div class="offer">
+      	<h1>50% oFF Maharashtrian Dishes</h1>
+      </div>
+      <section class="gallery-section">
+      	<h2>Our Gallery</h2>
+      	<div class="gallery">
+      		<img src="https://www.kayak.co.uk/news/wp-content/uploads/sites/5/2022/10/THEME_FOOD_INDIAN-CUISINE-GettyImages-526749337-1.jpg">
+
+      		<img src="https://as1.ftcdn.net/v2/jpg/04/48/22/56/1000_F_448225615_UHVjFDUSa9ulbtDII7ndJTlZjLkoV2w4.jpg">
+
+      		<img src="https://assets.vogue.com/photos/63d169f727f1d528635b4287/master/w_2560%2Cc_limit/GettyImages-1292563627.jpg">
+
+      		<img src="https://www.lifeberrys.com/img/article/indian-dishes-6-1680678230-lb.jpg">
+
+      		<img src="https://res.cloudinary.com/rainforest-cruises/images/c_fill,g_auto/f_auto,q_auto/w_1120,h_732,c_fill,g_auto/v1661347392/india-food-paratha/india-food-paratha-1120x732.jpg">
+
+      		<img src="https://tse1.explicit.bing.net/th/id/OIP.KXbodQ4I4NWQAGViYNlYHQHaFj?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+      		<img src="https://bellyfull.net/wp-content/uploads/2022/08/Lo-Mein-blog-5.jpg">
+
+      		<img src="https://i.pinimg.com/originals/ac/4b/94/ac4b9463bc4a1d69ad4f589fef95be5c.jpg">
+
+      		<img src="https://png.pngtree.com/thumb_back/fh260/background/20240204/pngtree-vegetarian-hyderabadi-dum-biryani-ramadan-food-image_15591827.png">
+
+      		<img src="https://images.pexels.com/photos/17223837/pexels-photo-17223837.jpeg?cs=srgb&dl=pexels-aditya-mara-425995080-17223837.jpg&fm=jpg">
+
+      		<img src="https://th.bing.com/th/id/R.1a32300a1f3d69708d49b08c6eb89693?rik=lt4UftWfwKgojw&pid=ImgRaw&r=0">
+
+      		<img src="https://madhurasrecipe.com/wp-content/uploads/2023/09/Ukadiche-Modak-Featured-Image-1024x683.jpg">
+      	</div>
+      </section>
+					</div>
+					<section class="review">
+						<h2>
+							Customer Reivews
+						</h2>
+						<div class="review-container">
+							<div class="review-card">
+								<img src="https://i.pinimg.com/originals/2c/9e/11/2c9e112e1ed85e337cc7d9477c132783.jpg">
+								<h3>Rutuja Doifode</h3>
+								<div class="star">⭐⭐⭐⭐⭐</div>
+								<p>Very nice ambience and delicious dishes.</p>
+							</div>
+                             
+							<div class="review-card">
+								<img src="https://i.pinimg.com/originals/2c/9e/11/2c9e112e1ed85e337cc7d9477c132783.jpg">
+								
+								<h3>Samruddhi Bhamare</h3>
+								<div class="star">⭐⭐⭐⭐⭐</div>
+								<p>Amazing food ,great services.</p>
+							</div>
+
+							<div class="review-card">
+								<img src="https://i.pinimg.com/originals/2c/9e/11/2c9e112e1ed85e337cc7d9477c132783.jpg">
+								
+								<h3>Rutuja Dani</h3>
+								<div class="star">⭐⭐⭐⭐⭐</div>
+								<p>Amazing food ,great taste.</p>
+							</div>
+						</div>
+					</section>
+				</div>
+			</div>
+			
+		</div>
+	</div>
+
+		</section>
+		<section class="contact-section" id="contact">
+			<div class="contact-heading">
+				<h5>Contact Us</h5>
+				<h2>Contact B9 Resturant</h2>
+				<p>We had wlove to welcome you,visit Us or Contact</p>
+			</div>
+			<div>
+				<div class="contact-item">
+					<div>
+					<h3>Adddress</h3>
+					<p>123 food street</p>
+					<p>Shevgaon,Maharashtra 414502</p>
+				</div>
+			</div>
+
+					<div class="contact-item">
+						<h3>Phone</h3>
+						<p>+91 9370537653</p>
+						<p>+91 9139225471</p>
+					</div>
+					<div class="contact-item">
+			
+				<h3>Email</h3>
+				<p>B9info@gmail.com</p>
+				<p>B9book@gmail.com</p>
+			</div>
+			<div class="contact-item">
+				<h3>Hours</h3>
+				<p>Monday to Sunday</p>
+				<p>9:00 AM to 11:00 PM</p>
+			</div>
+				
+			</div>
+		</section>
+		<footer class="footer">
+			 <div class="social-icons">
+			 	<a href="#">
+			 		<img src="https://static.vecteezy.com/system/resources/previews/013/901/773/original/facebook-icon-ios-facebook-social-media-logo-on-white-background-free-free-vector.jpg" alt="facebook">
+			 	</a>
+			 	<a href="#">
+			 		<img src="https://static.vecteezy.com/system/resources/previews/024/170/870/large_2x/instagram-icon-logo-symbol-free-png.png" alt="instagram">
+			 	</a>
+			 	<a href="#">
+			 		<img src="https://th.bing.com/th/id/R.aa96dba2d64d799f0d1c6a02e4acdebb?rik=c8ee4vAHUDLR6g&riu=http%3a%2f%2fwww.freeiconspng.com%2fuploads%2fyoutube-icon-21.png&ehk=OC7MLPky6SWdtoLCCQRd94v%2bJ5GAFSBXzcJ%2fu4zbhNE%3d&risl=&pid=ImgRaw&r=0">
+			 	</a>
+			 </div>
+			 <hr>
+			 <p>Copyright: 2026 B9 Resturant.All rights reserved</p>
+		</footer>
+	</nav>
+</header>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
